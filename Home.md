@@ -12,3 +12,28 @@ Welcome to the dhis2-android-sdk wiki!
 ### [6.Development methodology](#development-methodology)
 
 ***
+
+
+## [[Functions]]:
+
+***
+
+## [[Sync methodology]]:
+
+***
+
+## [[Installation/configuration]]:
+
+***
+
+## [[Debug]]:
+
+***
+
+## [[Test]]:
+
+***
+
+## [[Development methodology]]:
+
+***
