@@ -16,24 +16,31 @@ Welcome to the dhis2-android-sdk wiki!
 
 ## [[Functions]]:
 
+[Up](https://github.com/EyeSeeTea/dhis2-android-sdk/wiki#sections)
 ***
 
 ## [[Sync methodology]]:
 
+[Up](https://github.com/EyeSeeTea/dhis2-android-sdk/wiki#sections)
 ***
 
 ## [[Installation/configuration]]:
 
+[Up](https://github.com/EyeSeeTea/dhis2-android-sdk/wiki#sections)
 ***
 
 ## [[Debug]]:
 
+[Up](https://github.com/EyeSeeTea/dhis2-android-sdk/wiki#sections)
 ***
 
 ## [[Test]]:
 
+[Up](https://github.com/EyeSeeTea/dhis2-android-sdk/wiki#sections)
 ***
 
 ## [[Development methodology]]:
 
+
+[Up](https://github.com/EyeSeeTea/dhis2-android-sdk/wiki#sections)
 ***
