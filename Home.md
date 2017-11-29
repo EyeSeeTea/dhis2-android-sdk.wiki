@@ -43,10 +43,10 @@ d2.logOut().call();
 
 sync tracked entity instances:
 
-d2.syncTrackedEntityInstances().call(); [Example](https://github.com/EyeSeeTea/dhis2-android-sdk/blob/development/core/src/androidTest/java/org/hisp/dhis/android/core/MetadataCallIntegrationTests.java#L71)
+d2.syncTrackedEntityInstances().call();
 
-logOut
-Program rule functions already implemented:
+
+# Program rule functions already implemented:
 
 Ceil: Rounds the input argument up to the nearest whole number.
 
