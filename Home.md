@@ -32,10 +32,10 @@ Clone the repository in the path of your project:
 
 Add a .gitmodules file with the follow content:
 
-[submodule "sdk"]
-	path = sdk
-	url = https://github.com/EyeSeeTea/dhis2-android-sdk
-	branch = development
+`[submodule "sdk"]`
+	`path = sdk`
+	`url = https://github.com/EyeSeeTea/dhis2-android-sdk`
+	`branch = development`
 
 end then run: git submodule update
 
@@ -43,17 +43,14 @@ This should clone the repository in a "sdk" folder in the root path of your proj
 
 Add in your settings.gradle the follow lines: 
 
-include ':app', ':core'
-
-project(':core').projectDir = new File(settingsDir, 'sdk/core')
+`include ':app', ':core'`
+`project(':core').projectDir = new File(settingsDir, 'sdk/core')`
 
 And add in app/build.gradle:
 
-dependencies {
-
-    compile project(':core')
-
-}
+`dependencies {`
+    `compile project(':core')`
+`}`
 
 [Up](https://github.com/EyeSeeTea/dhis2-android-sdk/wiki#sections)
 ***
