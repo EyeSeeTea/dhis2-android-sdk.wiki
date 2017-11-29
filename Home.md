@@ -117,15 +117,58 @@ The instrumental tests are placed in the folder androidTest, and the unitary tes
 
 To run the tests:
 
+Using android studio: 
+
 You can select Whole project in android studio ide to run all the tests. Or select a specify test, class, package, or module, clicking with the right button of the mouse and selecting "run test".
 
 For the instrumental test you need open a virtual machine. (Click on tool, android, and open AVD manager, to configure and launch a android emulator).
+
+Using gradle command:
+
+./gradlew test --info
+
+or run only tests of a specific project: 
+
+./gradlew core:test --info
 
 Some used these test libraries:
 
 Mockserver:
 
-Moquito:
+MockServer can be used for mocking any system you integrate with via HTTP or HTTPS (i.e. services, web sites, etc).
+
+MockServer can:
+
+return a "mock" response when a request matches an expectation
+
+forward a request when the request matches an expectation (i.e. a dynamic port forwarding proxy)
+
+execute a callback when a request matches an expectation, allowing the response to be created dynamically
+
+verify requests have been sent (i.e. as a test assertion)
+
+How use mock server:
+
+
+Mockito:
+
+What is mockito?
+
+Mockito is a mocking framework for Java. Mockito allows convenient creation of substitutes of real objects for testing purposes. Enjoy clean tests with mock objects, improved TDD experience and beautiful mocking API. 
+
+This is util to mock android components not present during the unit tests.
+
+How use mockito in sdk tests?
+
+[example](https://github.com/EyeSeeTea/dhis2-android-sdk/blob/development/core/src/test/java/org/hisp/dhis/android/core/user/UserRoleHandlerTests.java#L79)
+
+In that test the mockito is used to mock a user object, and added what should return this class for every method.
+
+Mockito is used to mock the android framework components in our tests to run it without android emulator like a unit tests.
+
+In the follow tests mockito is used to verify what methods are executed, in the example 
+mocks the store response using when()thenReturn(), and after that verify the follow calls. [Example](https://github.com/EyeSeeTea/dhis2-android-sdk/blob/development/core/src/test/java/org/hisp/dhis/android/core/user/UserRoleHandlerTests.java#L97)
+
 
 How extract DB:
 
