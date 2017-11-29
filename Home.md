@@ -17,33 +17,46 @@ Welcome to the dhis2-android-sdk wiki!
 ## [Functions]:
 
 The first step for all the calls is create the d2 object
+```
+        ConfigurationModel config = ConfigurationModel.builder()
+                .serverUrl(HttpUrl.parse("https://play.dhis2.org/dev/api/"))
+                .build();
+
+        d2 = new D2.Builder()
+                .configuration(config)
+                .databaseAdapter(databaseAdapter())
+                .okHttpClient(
+                        new OkHttpClient.Builder()
+                                .addInterceptor(BasicAuthenticatorFactory.create(databaseAdapter()))
+                                .build()
+                ).build();
+```
+
 [Example](https://github.com/EyeSeeTea/dhis2-android-sdk/blob/development/core/src/androidTest/java/org/hisp/dhis/android/core/MetadataCallIntegrationTests.java#L37)
 
 Login example:
 
-d2.logIn("user", "password").call(); 
+```d2.logIn("user", "password").call(); ```
+
 [Example](https://github.com/EyeSeeTea/dhis2-android-sdk/blob/development/core/src/androidTest/java/org/hisp/dhis/android/core/MetadataCallIntegrationTests.java#L67)
 
-pull metadata:
+Pull metadata:
 
-d2.syncMetaData().call(); 
+``` d2.syncMetaData().call(); ```
+
 [Example](https://github.com/EyeSeeTea/dhis2-android-sdk/blob/development/core/src/androidTest/java/org/hisp/dhis/android/core/MetadataCallIntegrationTests.java#L71)
 
 sync events:
 
-d2.syncSingleEvents().call();
+```d2.syncSingleEvents().call();```
 
 sync tracked entity instances:
 
-d2.syncSingleEvents().call(); 
+```d2.syncTrackedEntityInstances().call();```
 
 sync logout:
 
-d2.logOut().call();
-
-sync tracked entity instances:
-
-d2.syncTrackedEntityInstances().call();
+```d2.logOut().call();```
 
 
   Program rule functions already implemented:
@@ -74,29 +87,31 @@ addDays, condition, zpvc, addControlDigits, checkControlDigits, concatenate, cou
 Steps:
 
 Add a .gitmodules file with the follow content:
-
+```
  [submodule "sdk"]
 
           path = sdk
           url = https://github.com/EyeSeeTea/dhis2-android-sdk
           branch = development
-
+```
 then run: git submodule update
 
-This should clone the repository in a "sdk" folder in the root path of your project.
+This should clone the repository in a "sdk"folder and "development" branch in the root path of your project.
 
 Add in your settings.gradle the follow lines: 
 
+```
 include ':app', ':core'
-
 project(':core').projectDir = new File(settingsDir, 'sdk/core')
+```
 
 And add in app/build.gradle:
 
+```
 dependencies {
      compile project(':core')
 }
-
+```
 [Up](https://github.com/EyeSeeTea/dhis2-android-sdk/wiki#sections)
 ***
 
@@ -125,11 +140,15 @@ For the instrumental test you need open a virtual machine. (Click on tool, andro
 
 Using gradle command:
 
+```
 ./gradlew test --info
+```
 
 or run only tests of a specific project: 
 
+```
 ./gradlew core:test --info
+```
 
 Some used these test libraries:
 
@@ -179,11 +198,11 @@ Add a breakpoint before database changes for example in this line: [Example](
 https://github.com/EyeSeeTea/dhis2-android-sdk/blob/development/core/src/androidTest/java/org/hisp/dhis/android/core/MetadataCallIntegrationTests.java#L72)
 
 and pull the database using adb, enter on terminal:
-
+```
 adb pull /data/user/0/org.hisp.dhis.android.test/databases/databasename.db /your/path/
-
+```
 In some android versions could be permissions problem, you can try this sequence of commands:
-
+```
 adb pull
 
 su
@@ -195,7 +214,7 @@ exit
 exit
 
 adb pull /mnt/sdcard/databasename.db /your/path/
-
+```
 [Up](https://github.com/EyeSeeTea/dhis2-android-sdk/wiki#sections)
 ***
 
