@@ -46,7 +46,7 @@ sync tracked entity instances:
 d2.syncTrackedEntityInstances().call();
 
 
-# Program rule functions already implemented:
+- Program rule functions already implemented:
 
 Ceil: Rounds the input argument up to the nearest whole number.
 
