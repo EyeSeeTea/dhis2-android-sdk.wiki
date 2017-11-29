@@ -28,8 +28,6 @@ Welcome to the dhis2-android-sdk wiki!
 
 Steps:
 
-Clone the repository in the path of your project:
-
 Add a .gitmodules file with the follow content:
 
  [submodule "sdk"]
