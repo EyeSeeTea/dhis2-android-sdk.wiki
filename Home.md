@@ -97,6 +97,9 @@ addDays, condition, zpvc, addControlDigits, checkControlDigits, concatenate, cou
 
 ## [Sync methodology]:
 
+The synchronization methodology is incremental. When a synchronization is successful, the date of the last update is saved in the sdk shared preferences, and the following synchronization calls only get new or updated data or metadata filtering by the lastUpdate date.
+
+
 [Up](https://github.com/EyeSeeTea/dhis2-android-sdk/wiki#sections)
 ***
 
