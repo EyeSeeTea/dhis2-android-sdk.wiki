@@ -112,7 +112,8 @@ Add a .gitmodules file with the follow content:
           url = https://github.com/EyeSeeTea/dhis2-android-sdk
           branch = development
 ```
-then run: git submodule update
+then run: 
+```git submodule update```
 
 This should clone the repository in a "sdk"folder and "development" branch in the root path of your project.
 
@@ -140,23 +141,26 @@ dependencies {
 
 ## [Test]:
 
-How run the test:
+**Before run tests**
 
-For run the instrumental tests is necessary a real android device, or a android emulator connected.
+The instrumental tests needs a real android device, or a android emulator connected.
 
-For the unitary tests only is necessary click right button and click on run test.
+The instrumental tests are placed in the folder androidTest, and the unit test in the folder test.
 
-The instrumental tests are placed in the folder androidTest, and the unitary test in the folder test.
+**How run tests**
 
-To run the tests:
+<dl>
+  <dt>Using android studio</dt> 
+</dl>
 
-Using android studio: 
 
 You can select Whole project in android studio ide to run all the tests. Or select a specify test, class, package, or module, clicking with the right button of the mouse and selecting "run test".
 
 For the instrumental test you need open a virtual machine. (Click on tool, android, and open AVD manager, to configure and launch a android emulator).
 
-Using gradle command:
+<dl>
+  <dt>Using gradle command</dt> 
+</dl>
 
 ```
 ./gradlew test --info
@@ -170,11 +174,13 @@ or run only tests of a specific project:
 
 Some used these test libraries:
 
-Mockserver:
+**Mockserver**
 
 MockServer can be used for mocking any system you integrate with via HTTP or HTTPS (i.e. services, web sites, etc).
 
-MockServer can:
+<dl>
+  <dt>MockServer can</dt> 
+</dl>
 
 return a "mock" response when a request matches an expectation
 
@@ -184,18 +190,30 @@ execute a callback when a request matches an expectation, allowing the response 
 
 verify requests have been sent (i.e. as a test assertion)
 
-How use mock server:
+<dl>
+  <dt>How use mock server</dt> 
+</dl>
+
+```
+
+[Official website](http://www.mock-server.com)
+
+**Mockito:**
+
+<dl>
+  <dt>What is mockito?</dt> 
+</dl>
 
 
-Mockito:
-
-What is mockito?
 
 Mockito is a mocking framework for Java. Mockito allows convenient creation of substitutes of real objects for testing purposes. Enjoy clean tests with mock objects, improved TDD experience and beautiful mocking API. 
 
 This is util to mock android components not present during the unit tests.
 
-How use mockito in sdk tests?
+<dl>
+  <dt>How use mockito?</dt> 
+</dl>
+
 
 [example](https://github.com/EyeSeeTea/dhis2-android-sdk/blob/development/core/src/test/java/org/hisp/dhis/android/core/user/UserRoleHandlerTests.java#L79)
 
@@ -204,10 +222,14 @@ In that test the mockito is used to mock a user object, and added what should re
 Mockito is used to mock the android framework components in our tests to run it without android emulator like a unit tests.
 
 In the follow tests mockito is used to verify what methods are executed, in the example 
-mocks the store response using when()thenReturn(), and after that verify the follow calls. [Example](https://github.com/EyeSeeTea/dhis2-android-sdk/blob/development/core/src/test/java/org/hisp/dhis/android/core/user/UserRoleHandlerTests.java#L97)
+mocks the store response using when()thenReturn(), and after that verify the follow calls. 
+[Example](https://github.com/EyeSeeTea/dhis2-android-sdk/blob/development/core/src/test/java/org/hisp/dhis/android/core/user/UserRoleHandlerTests.java#L97)
 
+[Official website](http://site.mockito.org)
 
-How extract DB:
+<dl>
+  <dt>How extract DB</dt> 
+</dl>
 
 In the case of the test, you need add a database name, replacing the null parameter by a string in the line:
 [Example](https://github.com/EyeSeeTea/dhis2-android-sdk/blob/development/core/src/androidTest/java/org/hisp/dhis/android/core/data/database/AbsStoreTestCase.java#L47)
