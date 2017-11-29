@@ -36,7 +36,7 @@ Add a .gitmodules file with the follow content:
           url = https://github.com/EyeSeeTea/dhis2-android-sdk
           branch = development
 
-end then run: git submodule update
+then run: git submodule update
 
 This should clone the repository in a "sdk" folder in the root path of your project.
 
