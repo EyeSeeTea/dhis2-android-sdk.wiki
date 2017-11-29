@@ -16,7 +16,7 @@ Welcome to the dhis2-android-sdk wiki!
 
 ## [Functions]:
 
-Already implemented:
+Program rule functions already implemented:
 
 Ceil: Rounds the input argument up to the nearest whole number.
 
