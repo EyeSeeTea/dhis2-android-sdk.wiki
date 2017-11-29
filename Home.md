@@ -87,10 +87,43 @@ The first step for all the calls is create the d2 object
 
   <dt>WeeksBetween</dt>
   <dd>Produces the number of full weeks between two data elements/attributes of type date. The static date format is 'yyyy-MM-dd'.</dd>
+
+  <dt>MonthsBetween</dt>
+  <dd>Function which will return the number of months between the two given dates.</dd>
+
+  <dt>Zing</dt>
+  <dd>Function which will return zero if the argument is a negative number.</dd>
+
+  <dt>Oizp</dt>
+  <dd>Function which will return one if the argument is zero or a positive number, and zero if not.</dd>
+
+  <dt>Zpvc</dt>
+  <dd>Function which will return the count of zero or positive values among the given argument values.</dd>
+
+  <dt>Condition</dt>
+  <dd>Functions which will return the true value if the condition is true, false value if not.</dd>
+
+  <dt>YearsBetween</dt>
+  <dd>Function which will return the number of years between the two given dates.</dd>
+
+  <dt>Modulus</dt>
+  <dd>Produces the modulus when dividing the first with the second argument.</dd>
+
+  <dt>Concatenate</dt>
+  <dd>Produces a string concatenated string from the input parameters. Supports any number of parameters.</dd>
+
+  <dt>Concatenate</dt>
+  <dd>Produces a string concatenated string from the input parameters. Supports any number of parameters.</dd>
+
+  <dt>AddDays</dt>
+  <dd>Produces a date based on the first argument date, adding the second argument number of days.</dd>
+
+  <dt>Count</dt>
+  <dd>Counts the number of values that is entered for the source field in the argument. The source field parameter is the name of one of the defined source fields in the program.</dd>
 </dl>
 
 Not implemented at the moment of the creation of this wiki: 
-addDays, condition, zpvc, addControlDigits, checkControlDigits, concatenate, count, countIfValue, countIfZeroPos, lastEventDate, left, length, modulus, monthsBetween, oizp, right, round, split, substring, validatePattern, yearsBetween, zing.
+addControlDigits, checkControlDigits, countIfValue, countIfZeroPos, lastEventDate, left, length, right, round, split, substring, validatePattern.
 
 [Up](https://github.com/EyeSeeTea/dhis2-android-sdk/wiki#sections)
 ***
