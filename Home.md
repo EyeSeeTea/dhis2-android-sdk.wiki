@@ -14,7 +14,7 @@ Welcome to the dhis2-android-sdk wiki!
 ***
 
 
-## [[Functions]]:
+## [Functions]:
 
 Already implemented:
 
@@ -31,12 +31,12 @@ WeeksBetween: Produces the number of full weeks between two data elements/attrib
 [Up](https://github.com/EyeSeeTea/dhis2-android-sdk/wiki#sections)
 ***
 
-## [[Sync methodology]]:
+## [Sync methodology]:
 
 [Up](https://github.com/EyeSeeTea/dhis2-android-sdk/wiki#sections)
 ***
 
-## [[Installation/configuration]]:
+## [Installation/configuration]:
 
 Steps:
 
@@ -67,12 +67,12 @@ dependencies {
 [Up](https://github.com/EyeSeeTea/dhis2-android-sdk/wiki#sections)
 ***
 
-## [[Debug]]:
+## [Debug]:
 
 [Up](https://github.com/EyeSeeTea/dhis2-android-sdk/wiki#sections)
 ***
 
-## [[Test]]:
+## [Test]:
 
 How run the test:
 
@@ -97,7 +97,7 @@ Moquito:
 [Up](https://github.com/EyeSeeTea/dhis2-android-sdk/wiki#sections)
 ***
 
-## [[Development methodology]]:
+## [Development methodology]:
 
 The sdk is developed using the Test-Driven Development methodology.
 
