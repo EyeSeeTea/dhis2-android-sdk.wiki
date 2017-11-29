@@ -16,6 +16,18 @@ Welcome to the dhis2-android-sdk wiki!
 
 ## [[Functions]]:
 
+Already implemented:
+
+Ceil: Rounds the input argument up to the nearest whole number.
+
+DaysBetween: Produces the number of days between the first and second argument. If the second argument date is before the first argument the return value will be the negative number of days between the two dates. The static date format is 'yyyy-MM-dd'.
+
+Floor: 	Rounds the input argument down to the nearest whole number.
+
+HasValue: Evaluates to true of the argument source field contains a value, false if no value is entered.
+
+WeeksBetween: Produces the number of full weeks between two data elements/attributes of type date. The static date format is 'yyyy-MM-dd'.
+
 [Up](https://github.com/EyeSeeTea/dhis2-android-sdk/wiki#sections)
 ***
 
