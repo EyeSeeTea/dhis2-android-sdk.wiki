@@ -16,6 +16,33 @@ Welcome to the dhis2-android-sdk wiki!
 
 ## [Functions]:
 
+The first step for all the calls is create the d2 object: [Example](https://github.com/EyeSeeTea/dhis2-android-sdk/blob/development/core/src/androidTest/java/org/hisp/dhis/android/core/MetadataCallIntegrationTests.java#L37)
+
+Login example:
+
+d2.logIn("user", "password").call(); [Example](https://github.com/EyeSeeTea/dhis2-android-sdk/blob/development/core/src/androidTest/java/org/hisp/dhis/android/core/MetadataCallIntegrationTests.java#L67)
+
+pull metadata:
+
+d2.syncMetaData().call(); [Example](https://github.com/EyeSeeTea/dhis2-android-sdk/blob/development/core/src/androidTest/java/org/hisp/dhis/android/core/MetadataCallIntegrationTests.java#L71)
+
+sync events:
+
+d2.syncSingleEvents().call(); [Example](https://github.com/EyeSeeTea/dhis2-android-sdk/blob/development/core/src/androidTest/java/org/hisp/dhis/android/core/MetadataCallIntegrationTests.java#L71)
+
+sync tracked entity instances:
+
+d2.syncSingleEvents().call(); 
+
+sync logout:
+
+d2.logOut().call();
+
+sync tracked entity instances:
+
+d2.syncTrackedEntityInstances().call(); [Example](https://github.com/EyeSeeTea/dhis2-android-sdk/blob/development/core/src/androidTest/java/org/hisp/dhis/android/core/MetadataCallIntegrationTests.java#L71)
+
+logOut
 Program rule functions already implemented:
 
 Ceil: Rounds the input argument up to the nearest whole number.
