@@ -16,19 +16,22 @@ Welcome to the dhis2-android-sdk wiki!
 
 ## [Functions]:
 
-The first step for all the calls is create the d2 object: [Example](https://github.com/EyeSeeTea/dhis2-android-sdk/blob/development/core/src/androidTest/java/org/hisp/dhis/android/core/MetadataCallIntegrationTests.java#L37)
+The first step for all the calls is create the d2 object
+[Example](https://github.com/EyeSeeTea/dhis2-android-sdk/blob/development/core/src/androidTest/java/org/hisp/dhis/android/core/MetadataCallIntegrationTests.java#L37)
 
 Login example:
 
-d2.logIn("user", "password").call(); [Example](https://github.com/EyeSeeTea/dhis2-android-sdk/blob/development/core/src/androidTest/java/org/hisp/dhis/android/core/MetadataCallIntegrationTests.java#L67)
+d2.logIn("user", "password").call(); 
+[Example](https://github.com/EyeSeeTea/dhis2-android-sdk/blob/development/core/src/androidTest/java/org/hisp/dhis/android/core/MetadataCallIntegrationTests.java#L67)
 
 pull metadata:
 
-d2.syncMetaData().call(); [Example](https://github.com/EyeSeeTea/dhis2-android-sdk/blob/development/core/src/androidTest/java/org/hisp/dhis/android/core/MetadataCallIntegrationTests.java#L71)
+d2.syncMetaData().call(); 
+[Example](https://github.com/EyeSeeTea/dhis2-android-sdk/blob/development/core/src/androidTest/java/org/hisp/dhis/android/core/MetadataCallIntegrationTests.java#L71)
 
 sync events:
 
-d2.syncSingleEvents().call(); [Example](https://github.com/EyeSeeTea/dhis2-android-sdk/blob/development/core/src/androidTest/java/org/hisp/dhis/android/core/MetadataCallIntegrationTests.java#L71)
+d2.syncSingleEvents().call();
 
 sync tracked entity instances:
 
@@ -123,6 +126,32 @@ Some used these test libraries:
 Mockserver:
 
 Moquito:
+
+How extract DB:
+
+In the case of the test, you need add a database name, replacing the null parameter by a string in the line:
+[Example](https://github.com/EyeSeeTea/dhis2-android-sdk/blob/development/core/src/androidTest/java/org/hisp/dhis/android/core/data/database/AbsStoreTestCase.java#L47)
+
+Add a breakpoint before database changes for example in this line: [Example](
+https://github.com/EyeSeeTea/dhis2-android-sdk/blob/development/core/src/androidTest/java/org/hisp/dhis/android/core/MetadataCallIntegrationTests.java#L72)
+
+and pull the database using adb, enter on terminal:
+
+adb pull /data/user/0/org.hisp.dhis.android.test/databases/databasename.db /your/path/
+
+In some android versions could be permissions problem, you can try this sequence of commands:
+
+adb pull
+
+su
+
+adb cp /data/user/0/org.hisp.dhis.android.test/databases/databasename.db /mnt/sdcard/databasename.db
+
+exit
+
+exit
+
+adb pull /mnt/sdcard/databasename.db /your/path/
 
 [Up](https://github.com/EyeSeeTea/dhis2-android-sdk/wiki#sections)
 ***
