@@ -33,43 +33,61 @@ The first step for all the calls is create the d2 object
 ```
 
 [Example](https://github.com/EyeSeeTea/dhis2-android-sdk/blob/development/core/src/androidTest/java/org/hisp/dhis/android/core/MetadataCallIntegrationTests.java#L37)
-
-Login example:
+<dl>
+  <dt>Login</dt> 
+</dl>
 
 ```d2.logIn("user", "password").call(); ```
 
-[Example](https://github.com/EyeSeeTea/dhis2-android-sdk/blob/development/core/src/androidTest/java/org/hisp/dhis/android/core/MetadataCallIntegrationTests.java#L67)
+[Example](https://github.com/EyeSeeTea/dhis2-android-sdk/blob/development/core/src/androidTest/java/org/hisp/dhis/android/core/MetadataCallIntegrationTests.java#L67) 
 
-Pull metadata:
+<dl>
+  <dt>Pull metadata</dt> 
+</dl>
+
 
 ``` d2.syncMetaData().call(); ```
 
 [Example](https://github.com/EyeSeeTea/dhis2-android-sdk/blob/development/core/src/androidTest/java/org/hisp/dhis/android/core/MetadataCallIntegrationTests.java#L71)
 
-sync events:
+<dl>
+  <dt>Sync events</dt> 
+</dl>
 
 ```d2.syncSingleEvents().call();```
 
-sync tracked entity instances:
+<dl>
+  <dt>Sync tracked entity instances</dt> 
+</dl>
 
 ```d2.syncTrackedEntityInstances().call();```
-
-sync logout:
+<dl>
+  <dt>Logout</dt> 
+</dl>
 
 ```d2.logOut().call();```
 
 
-  Program rule functions already implemented:
+<dl>
+  <dt>Program rule functions already implemented</dt> 
+</dl> 
 
-Ceil: Rounds the input argument up to the nearest whole number.
+<dl>
+  <dt>Ceil</dt>
+  <dd>Rounds the input argument up to the nearest whole number.</dd>
 
-DaysBetween: Produces the number of days between the first and second argument. If the second argument date is before the first argument the return value will be the negative number of days between the two dates. The static date format is 'yyyy-MM-dd'.
+  <dt>DaysBetween</dt>
+  <dd>Produces the number of days between the first and second argument. If the second argument date is before the first argument the return value will be the negative number of days between the two dates. The static date format is 'yyyy-MM-dd'.</dd>
 
-Floor: 	Rounds the input argument down to the nearest whole number.
+  <dt>Floor</dt>
+  <dd>Rounds the input argument down to the nearest whole number.</dd>
 
-HasValue: Evaluates to true of the argument source field contains a value, false if no value is entered.
+  <dt>HasValue</dt>
+  <dd>Evaluates to true of the argument source field contains a value, false if no value is entered.</dd>
 
-WeeksBetween: Produces the number of full weeks between two data elements/attributes of type date. The static date format is 'yyyy-MM-dd'.
+  <dt>WeeksBetween</dt>
+  <dd>Produces the number of full weeks between two data elements/attributes of type date. The static date format is 'yyyy-MM-dd'.</dd>
+</dl>
 
 Not implemented at the moment of the creation of this wiki: 
 addDays, condition, zpvc, addControlDigits, checkControlDigits, concatenate, count, countIfValue, countIfZeroPos, lastEventDate, left, length, modulus, monthsBetween, oizp, right, round, split, substring, validatePattern, yearsBetween, zing.
