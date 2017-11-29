@@ -28,6 +28,9 @@ HasValue: Evaluates to true of the argument source field contains a value, false
 
 WeeksBetween: Produces the number of full weeks between two data elements/attributes of type date. The static date format is 'yyyy-MM-dd'.
 
+Not implemented at the moment of the creation of this wiki: 
+addDays, condition, zpvc, addControlDigits, checkControlDigits, concatenate, count, countIfValue, countIfZeroPos, lastEventDate, left, length, modulus, monthsBetween, oizp, right, round, split, substring, validatePattern, yearsBetween, zing.
+
 [Up](https://github.com/EyeSeeTea/dhis2-android-sdk/wiki#sections)
 ***
 
