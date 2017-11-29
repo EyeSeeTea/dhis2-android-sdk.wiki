@@ -194,8 +194,6 @@ verify requests have been sent (i.e. as a test assertion)
   <dt>How use mock server</dt> 
 </dl>
 
-```
-
 [Official website](http://www.mock-server.com)
 
 **Mockito:**
