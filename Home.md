@@ -120,10 +120,16 @@ The first step for all the calls is create the d2 object
 
   <dt>Count</dt>
   <dd>Counts the number of values that is entered for the source field in the argument. The source field parameter is the name of one of the defined source fields in the program.</dd>
+
+  <dt>Validate Pattern</dt>
+  <dd>Counts the number of values that is entered for the source field in the argument. The source field parameter is the name of one of the defined source fields in the program.</dd>
+
+  <dt>Substring</dt>
+  <dd>Evaluates to the part of a string specified by the start and end character number..</dd>
 </dl>
 
 Not implemented at the moment of the creation of this wiki: 
-addControlDigits, checkControlDigits, countIfValue, countIfZeroPos, lastEventDate, left, length, right, round, split, substring, validatePattern.
+addControlDigits, checkControlDigits, countIfValue, countIfZeroPos, lastEventDate, left, length, right, round, split.
 
 [Up](https://github.com/EyeSeeTea/dhis2-android-sdk/wiki#sections)
 ***
