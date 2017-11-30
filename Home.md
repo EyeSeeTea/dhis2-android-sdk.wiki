@@ -178,6 +178,28 @@ dependencies {
 
 ## [Debug]:
 
+How enable http log:
+
+It's necessary to have the logging-interceptor library
+```androidTestCompile "com.squareup.okhttp3:logging-interceptor:${libraries.okhttp}"```
+
+It's necessary to add a logging interceptor in OkHttpClient builder.
+
+Example
+
+```HttpLoggingInterceptor loggingInterceptor = new HttpLoggingInterceptor();
+loggingInterceptor.setLevel(HttpLoggingInterceptor.Level.BASIC);
+d2 = new D2.Builder()
+       .configuration(config)
+       .databaseAdapter(databaseAdapter())
+       .okHttpClient(
+              new OkHttpClient.Builder()
+                        .addInterceptor(BasicAuthenticatorFactory.create(databaseAdapter()))
+                        .addInterceptor(loggingInterceptor)
+                        .build()
+              ).build();
+```
+
 [Up](https://github.com/EyeSeeTea/dhis2-android-sdk/wiki#sections)
 ***
 
@@ -236,6 +258,31 @@ verify requests have been sent (i.e. as a test assertion)
   <dt>How use mock server</dt> 
 </dl>
 
+Replace the real url by the mocked server url on d2 constructors in the test setUp 
+
+The server can be set to execute a callback when receiving a particular request. 
+In the example we check the number of downloaded events.
+
+The first step is create the enqueue mock responses:
+
+```        dhis2MockServer.enqueueMockResponse("system_info.json");
+        dhis2MockServer.enqueueMockResponse("user.json");
+        dhis2MockServer.enqueueMockResponse("organisationUnits.json");
+        dhis2MockServer.enqueueMockResponse("programs.json");
+        dhis2MockServer.enqueueMockResponse("tracked_entities.json");
+        dhis2MockServer.enqueueMockResponse("option_sets.json");
+```
+After that call the method:
+
+```        List<OptionSet> optionSets = d2.syncMetaData().call();```
+
+And assert result:
+
+```        assertThat(downloadedEvents.size(), is(57));```
+
+
+[Example](https://github.com/EyeSeeTea/dhis2-android-sdk/blob/31c6c57e0f2440894c4b7cd73708aeb4c6422870/core/src/androidTest/java/org/hisp/dhis/android/core/event/EventCallShould.java#L26)
+
 [Official website](http://www.mock-server.com)
 
 **Mockito:**
@@ -243,8 +290,6 @@ verify requests have been sent (i.e. as a test assertion)
 <dl>
   <dt>What is mockito?</dt> 
 </dl>
-
-
 
 Mockito is a mocking framework for Java. Mockito allows convenient creation of substitutes of real objects for testing purposes. Enjoy clean tests with mock objects, improved TDD experience and beautiful mocking API. 
 
