@@ -141,10 +141,13 @@ The first step for all the calls is create the d2 object
 
   <dt>Length</dt>
   <dd>Find the length of a string.</dd>
+
+  <dt>LastEventDate</dt>
+  <dd>Find the last event date.</dd>
 </dl>
 
 Not implemented at the moment of the creation of this wiki: 
-addControlDigits, checkControlDigits, countIfValue, countIfZeroPos, lastEventDate
+addControlDigits, checkControlDigits, countIfValue, countIfZeroPos
 
 [Up](https://github.com/EyeSeeTea/dhis2-android-sdk/wiki#sections)
 ***
