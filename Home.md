@@ -125,11 +125,26 @@ The first step for all the calls is create the d2 object
   <dd>Counts the number of values that is entered for the source field in the argument. The source field parameter is the name of one of the defined source fields in the program.</dd>
 
   <dt>Substring</dt>
-  <dd>Evaluates to the part of a string specified by the start and end character number..</dd>
+  <dd>Evaluates to the part of a string specified by the start and end character number.</dd>
+
+  <dt>Split</dt>
+  <dd>Split the text by delimiter, and keep the nth element(0 is the first).</dd>
+
+  <dt>Round</dt>
+  <dd>Rounds the input argument to the nearest whole number.</dd>
+
+  <dt>Right</dt>
+  <dd>Evaluates to the right part of a text, num-chars from the last character.</dd>
+
+  <dt>Left</dt>
+  <dd>Evaluates to the left part of a text, num-chars from the first character.</dd>
+
+  <dt>Length</dt>
+  <dd>Find the length of a string.</dd>
 </dl>
 
 Not implemented at the moment of the creation of this wiki: 
-addControlDigits, checkControlDigits, countIfValue, countIfZeroPos, lastEventDate, left, length, right, round, split.
+addControlDigits, checkControlDigits, countIfValue, countIfZeroPos, lastEventDate
 
 [Up](https://github.com/EyeSeeTea/dhis2-android-sdk/wiki#sections)
 ***
