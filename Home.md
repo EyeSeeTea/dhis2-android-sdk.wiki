@@ -144,10 +144,15 @@ The first step for all the calls is create the d2 object
 
   <dt>LastEventDate</dt>
   <dd>Find the last event date.</dd>
+
+  <dt>CountIfZeroPos</dt>
+  <dd>Counts the number of values that is zero or positive entered for the source field in the argument.</dd>
+
+  <dt>CountIfValue</dt>
+  <dd>Counts the number of matching values that is entered for the source field in the first argument. Only occurrences that matches the second argument is counted.</dd>
 </dl>
 
-Not implemented at the moment of the creation of this wiki: 
-addControlDigits, checkControlDigits, countIfValue, countIfZeroPos
+Not implemented at the moment of the creation of this wiki:  addControlDigits, checkControlDigits.
 
 [Up](https://github.com/EyeSeeTea/dhis2-android-sdk/wiki#sections)
 ***
