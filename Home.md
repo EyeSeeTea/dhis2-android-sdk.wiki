@@ -208,6 +208,26 @@ or run only tests of a specific project:
 ./gradlew core:test --info
 ```
 
+<dl>
+  <dt>How see results</dt> 
+</dl>
+
+To see detailed results, you can view the generated html reports.
+
+core-rules-android result:
+
+dhis2-android-sdk/core-rules-android/build/reports/androidTests/connected/index.html
+
+core results:
+
+dhis2-android-sdk/core/build/reports/tests/testDebugUnitTest/index.html
+dhis2-android-sdk/core/build/reports/androidTests/testDebugUnitTest/index.html
+
+core-rules result:
+
+dhis2-android-sdk/core-rules/build/reports/tests/test/index.html
+
+
 External libraries:
 
 **Mockserver**
