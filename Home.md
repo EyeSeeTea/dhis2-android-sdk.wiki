@@ -199,7 +199,7 @@ For the instrumental test you need open a virtual machine. (Click on tool, andro
 </dl>
 
 ```
-./gradlew test --info
+gradlew test connectedAndroidTest --info
 ```
 
 or run only tests of a specific project: 
